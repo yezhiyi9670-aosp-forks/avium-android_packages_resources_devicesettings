@@ -1,19 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2013-2016 The CyanogenMod Project
-                   2017-2026 The LineageOS Project
-
-     Licensed under the Apache License, Version 2.0 (the "License");
-     you may not use this file except in compliance with the License.
-     You may obtain a copy of the License at
-
-          http://www.apache.org/licenses/LICENSE-2.0
-
-     Unless required by applicable law or agreed to in writing, software
-     distributed under the License is distributed on an "AS IS" BASIS,
-     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-     See the License for the specific language governing permissions and
-     limitations under the License.
+     SPDX-FileCopyrightText: 2013-2016 The CyanogenMod Project
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Qabaqcıl ayarlar</string>
@@ -103,7 +92,7 @@
     <string name="disabled">Sıradan çıxarıldı</string>
     <string name="none">Yoxdur</string>
     <string name="doze_settings_help_title">Kömək</string>
-    <string name="doze_settings_help_text">Bu özəllik bildiriş ekranını başlatmaq üçün sensorları istifadə edir. Seçilmiş sensor yalnız cihaz bildiriş alanda fəallaşır, batareya istifadəsini azaltmağa kömək edər. Ekran sönəndə seçilmiş sensoru fəal etmək üçün bir seçim də var, ancaq bu daha çox batereya istifadəsinə səbəb ola bilər.</string>
+    <string name="doze_settings_help_text">Bu özəllik bildiriş ekranını başlatmaq üçün sensorları istifadə edir. Seçilmiş sensor yalnız cihaz bildiriş alanda fəallaşır, batareya istifadəsini azaltmağa kömək edər. Ekran sönəndə seçilmiş sensoru fəal etmək üçün bir seçənək də var, ancaq bu daha çox batereya istifadəsinə səbəb ola bilər.</string>
     <string name="button_panel_title">Əlavə düymələr</string>
     <string name="button_swap_title">Düymələri dəyişdir</string>
     <string name="button_swap_summary">Ən son tətbiqlər və geri düymələrinin yerini dəyişdir</string>
@@ -140,7 +129,7 @@
     <string name="popup_calibration_title">Kalibrasiya</string>
     <string name="popup_calibration_summary">Açılan kamera mühərrikini kalibrlə</string>
     <string name="popup_calibration_warning_title">Mühərrik kalibrasiyası</string>
-    <string name="popup_calibration_warning_text">Kalibrləməni lazımsız istifadə etmək daimi nasazlığa səbəb ola bilər. Yalnız düzgün hərəkət etmədikdə və ya yanlış vəziyyətdə olduğu halda açılan kamera mühərrikini kalibrləmək tövsiyə olunur.</string>
+    <string name="popup_calibration_warning_text">Kalibrləmənin gərəksiz istifadəsi daimi nasazlığa səbəb ola bilər. Açılan kamera mühərrikini, yalnız düzgün hərəkət etmədikdə və ya yanlış vəziyyətdə olduğu halda kalibrləmək tövsiyə olunur.</string>
     <string name="popup_camera_tip">Xəbərdarlıq</string>
     <string name="popup_camera_takeback_failed_calibrate">Ön kamera bağlanıla bilmir. Mühərriki kalibrləməyə çalışın.</string>
     <string name="popup_camera_popup_failed_calibrate">Ön kamera açıla bilmir. Mühərriki kalibrləməyə çalışın.</string>
@@ -174,6 +163,8 @@
     <string name="alert_slider_mode_dnd_priority_only">Yalnız prioritet</string>
     <string name="alert_slider_mode_dnd_total_silence">Tam səssizlik</string>
     <string name="alert_slider_mode_dnd_alarms_only">Yalnız zəngli saatlar</string>
+    <string name="alert_slider_mode_torch_on">Fənər yanır</string>
+    <string name="alert_slider_mode_torch_off">Fənər sönüb</string>
     <string name="alert_slider_mute_media_title">Media səsi yoxdur</string>
     <string name="alert_slider_mute_media_summary">Səssizə keçərkən medianı səssizə al</string>
     <string name="alert_slider_notification_dialog_title">Diyircək dialoqunu göstər</string>
