@@ -1,19 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2013-2016 The CyanogenMod Project
-                   2017-2026 The LineageOS Project
-
-     Licensed under the Apache License, Version 2.0 (the "License");
-     you may not use this file except in compliance with the License.
-     You may obtain a copy of the License at
-
-          http://www.apache.org/licenses/LICENSE-2.0
-
-     Unless required by applicable law or agreed to in writing, software
-     distributed under the License is distributed on an "AS IS" BASIS,
-     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-     See the License for the specific language governing permissions and
-     limitations under the License.
+     SPDX-FileCopyrightText: 2013-2016 The CyanogenMod Project
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="device_settings_app_name">Erweiterte Einstellungen</string>
@@ -101,6 +90,7 @@
     <string name="feedback_intensity_high">Stark</string>
     <string name="dialog_ok">OK</string>
     <string name="disabled">Deaktiviert</string>
+    <string name="none">Kein</string>
     <string name="doze_settings_help_title">Hilfe</string>
     <string name="doze_settings_help_text">Diese Features verwenden Sensoren, um im Standby kurz Benachrichtigungen einzublenden. Der gewählte Sensor wird nur bei Eingang einer Benachrichtigung aktiviert. Dies hilft dabei, den Stromverbrauch zu reduzieren. Alternativ kann der Sensor sofort beim Abschalten des Bildschirms aktiviert werden, wodurch sich jedoch der Stromverbrauch erhöht.</string>
     <string name="button_panel_title">Weitere Tasten</string>
@@ -167,6 +157,7 @@
     <string name="alert_slider_top_position">Obere Position</string>
     <string name="alert_slider_middle_position">Mittlere Position</string>
     <string name="alert_slider_bottom_position">Untere Position</string>
+    <string name="alert_slider_mode_none">Kein</string>
     <string name="alert_slider_mode_silent">Lautlos</string>
     <string name="alert_slider_mode_normal">Normal</string>
     <string name="alert_slider_mode_vibration">Vibration</string>
@@ -175,4 +166,6 @@
     <string name="alert_slider_mode_dnd_alarms_only">Nur Alarme</string>
     <string name="alert_slider_mute_media_title">Medien stumm</string>
     <string name="alert_slider_mute_media_summary">Bei Stummschaltung auch Medien stummschalten</string>
+    <string name="alert_slider_notification_dialog_title">Schiebereglerdialog anzeigen</string>
+    <string name="alert_slider_notification_dialog_summary">Dialog anzeigen, wenn die Position des Alarmschiebereglers geändert wird</string>
 </resources>
